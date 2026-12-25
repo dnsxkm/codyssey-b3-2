@@ -1,0 +1,4 @@
+- 커밋 제목과 PR 제목은 `<영문 type>: <구체적인 한글 변경 대상과 효과>` 형식으로 쓴다.
+- type은 feat, fix, docs, refactor, test, chore, revert 중 하나다.
+- `update`, `수정`처럼 대상을 알 수 없는 제목은 쓰지 않는다.
+- PR 본문의 How to Test 뒤에 `## Checklist` 섹션을 추가하고 `- [ ] 항목` 형식으로 2~3개를 쓴다.
